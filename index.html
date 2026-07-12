@@ -1,0 +1,1977 @@
+
+
+<!DOCTYPE html>
+
+<html lang="my">
+
+<head>
+
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>StarLink Shop - အဆင့်မြင့် ဒစ်ဂျစ်တယ်စတိုး</title>
+
+    <!-- Google Fonts: Outfit -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+    <style>
+
+        /* Reset & Variables */
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+
+            font-family: 'Outfit', sans-serif;
+
+            scroll-behavior: smooth;
+
+        }
+
+
+
+        :root {
+
+            --bg-color: #060814;
+
+            --card-bg: rgba(13, 17, 39, 0.6);
+
+            --border-color: rgba(255, 255, 255, 0.08);
+
+            --primary-accent: #00d2ff;
+
+            --secondary-accent: #7928ca;
+
+            --text-main: #f3f4f6;
+
+            --text-muted: #9ca3af;
+
+            --glow-color: rgba(0, 210, 255, 0.15);
+
+        }
+
+
+
+        body {
+
+            background-color: var(--bg-color);
+
+            background-image: radial-gradient(circle at 10% 20%, rgba(121, 40, 202, 0.15) 0%, transparent 40%),
+
+                              radial-gradient(circle at 90% 80%, rgba(0, 210, 255, 0.12) 0%, transparent 40%);
+
+            background-attachment: fixed;
+
+            color: var(--text-main);
+
+            line-height: 1.6;
+
+            overflow-x: hidden;
+
+        }
+
+
+
+        .container {
+
+            max-width: 1200px;
+
+            margin: 0 auto;
+
+            padding: 0 20px;
+
+        }
+
+
+
+        /* Header */
+
+        header {
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 100;
+
+            background: rgba(6, 8, 20, 0.8);
+
+            backdrop-filter: blur(12px);
+
+            border-bottom: 1px solid var(--border-color);
+
+            padding: 20px 0;
+
+        }
+
+
+
+        .nav-wrapper {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+        }
+
+
+
+        .logo {
+
+            font-weight: 800;
+
+            font-size: 1.5rem;
+
+            background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+            text-decoration: none;
+
+            letter-spacing: 1px;
+
+        }
+
+
+
+        .nav-links {
+
+            display: flex;
+
+            gap: 20px;
+
+            align-items: center;
+
+            flex-wrap: wrap;
+
+        }
+
+
+
+        .nav-links a {
+
+            color: var(--text-main);
+
+            text-decoration: none;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+
+            transition: color 0.3s ease;
+
+        }
+
+
+
+        .nav-links a:hover {
+
+            color: var(--primary-accent);
+
+        }
+
+
+
+        .cta-btn {
+
+            background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
+
+            color: #fff;
+
+            padding: 10px 22px;
+
+            border-radius: 50px;
+
+            font-weight: 700;
+
+            text-decoration: none;
+
+            box-shadow: 0 4px 15px var(--glow-color);
+
+            transition: all 0.3s ease;
+
+            border: none;
+
+            cursor: pointer;
+
+        }
+
+
+
+        .cta-btn:hover {
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 6px 20px rgba(0, 210, 255, 0.4);
+
+        }
+
+
+
+        /* Hero */
+
+        .hero {
+
+            padding: 80px 0 50px;
+
+            text-align: center;
+
+        }
+
+
+
+        .hero h1 {
+
+            font-size: 3rem;
+
+            font-weight: 800;
+
+            margin-bottom: 20px;
+
+            line-height: 1.2;
+
+        }
+
+
+
+        .hero h1 span {
+
+            background: linear-gradient(135deg, var(--primary-accent), #a855f7);
+
+            -webkit-background-clip: text;
+
+            -webkit-text-fill-color: transparent;
+
+        }
+
+
+
+        .hero p {
+
+            font-size: 1.1rem;
+
+            color: var(--text-muted);
+
+            max-width: 700px;
+
+            margin: 0 auto 30px;
+
+        }
+
+
+
+        .hero-buttons {
+
+            display: flex;
+
+            justify-content: center;
+
+            gap: 15px;
+
+            flex-wrap: wrap;
+
+        }
+
+
+
+        .btn-outline {
+
+            background: transparent;
+
+            border: 2px solid var(--primary-accent);
+
+            color: var(--primary-accent);
+
+            padding: 10px 22px;
+
+            border-radius: 50px;
+
+            font-weight: 700;
+
+            text-decoration: none;
+
+            transition: all 0.3s ease;
+
+        }
+
+
+
+        .btn-outline:hover {
+
+            background: var(--primary-accent);
+
+            color: var(--bg-color);
+
+            box-shadow: 0 0 15px var(--primary-accent);
+
+        }
+
+
+
+        /* Features */
+
+        .features {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+            gap: 20px;
+
+            margin-bottom: 60px;
+
+        }
+
+
+
+        .feature-card {
+
+            background: var(--card-bg);
+
+            border: 1px solid var(--border-color);
+
+            border-radius: 16px;
+
+            padding: 28px;
+
+            text-align: left;
+
+            transition: all 0.3s ease;
+
+            backdrop-filter: blur(10px);
+
+        }
+
+
+
+        .feature-card:hover {
+
+            border-color: rgba(0, 210, 255, 0.4);
+
+            transform: translateY(-5px);
+
+        }
+
+
+
+        .feature-icon {
+
+            font-size: 2rem;
+
+            margin-bottom: 12px;
+
+        }
+
+
+
+        .feature-card h3 {
+
+            font-size: 1.2rem;
+
+            font-weight: 700;
+
+            margin-bottom: 8px;
+
+        }
+
+
+
+        .feature-card p {
+
+            color: var(--text-muted);
+
+            font-size: 0.9rem;
+
+        }
+
+
+
+        /* Tabs */
+
+        .tabs-container {
+
+            text-align: center;
+
+            margin-bottom: 35px;
+
+        }
+
+
+
+        .tab-btn {
+
+            background: transparent;
+
+            border: 1px solid var(--border-color);
+
+            color: var(--text-muted);
+
+            padding: 8px 20px;
+
+            border-radius: 50px;
+
+            margin: 4px;
+
+            cursor: pointer;
+
+            font-weight: 600;
+
+            font-size: 0.9rem;
+
+            transition: all 0.3s ease;
+
+        }
+
+
+
+        .tab-btn:hover,
+
+        .tab-btn.active {
+
+            background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
+
+            color: white;
+
+            border-color: transparent;
+
+            box-shadow: 0 4px 15px var(--glow-color);
+
+        }
+
+
+
+        /* Product Grid */
+
+        .products-grid {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+
+            gap: 25px;
+
+            margin-bottom: 70px;
+
+        }
+
+
+
+        .product-card {
+
+            background: var(--card-bg);
+
+            border: 1px solid var(--border-color);
+
+            border-radius: 20px;
+
+            padding: 22px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: space-between;
+
+            transition: all 0.3s ease;
+
+            backdrop-filter: blur(10px);
+
+            position: relative;
+
+            overflow: hidden;
+
+        }
+
+
+
+        .product-card::before {
+
+            content: '';
+
+            position: absolute;
+
+            top: 0;
+
+            left: 0;
+
+            width: 100%;
+
+            height: 4px;
+
+            background: linear-gradient(90deg, var(--primary-accent), var(--secondary-accent));
+
+            opacity: 0;
+
+            transition: opacity 0.3s ease;
+
+        }
+
+
+
+        .product-card:hover {
+
+            border-color: rgba(255, 255, 255, 0.15);
+
+            transform: translateY(-5px);
+
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+        }
+
+
+
+        .product-card:hover::before {
+
+            opacity: 1;
+
+        }
+
+
+
+        /* Product Image */
+
+        .product-image {
+
+            width: 100%;
+
+            aspect-ratio: 16/10;
+
+            border-radius: 14px;
+
+            overflow: hidden;
+
+            margin-bottom: 14px;
+
+            background: #1a1f3a;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+        }
+
+
+
+        .product-image img {
+
+            width: 100%;
+
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+
+            transition: transform 0.3s ease;
+
+        }
+
+
+
+        .product-card:hover .product-image img {
+
+            transform: scale(1.02);
+
+        }
+
+
+
+        .product-image .fallback-icon {
+
+            font-size: 3rem;
+
+            opacity: 0.4;
+
+            color: #8a9bb5;
+
+        }
+
+
+
+        .product-header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            margin-bottom: 10px;
+
+        }
+
+
+
+        .product-emoji {
+
+            font-size: 1.8rem;
+
+            background: rgba(255, 255, 255, 0.05);
+
+            width: 44px;
+
+            height: 44px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 12px;
+
+        }
+
+
+
+        .product-badge {
+
+            background: rgba(0, 210, 255, 0.1);
+
+            color: var(--primary-accent);
+
+            font-size: 0.7rem;
+
+            font-weight: 700;
+
+            padding: 4px 10px;
+
+            border-radius: 20px;
+
+            text-transform: uppercase;
+
+        }
+
+
+
+        .product-card h3 {
+
+            font-size: 1.2rem;
+
+            font-weight: 700;
+
+            margin-bottom: 8px;
+
+        }
+
+
+
+        .product-desc {
+
+            color: var(--text-muted);
+
+            font-size: 0.88rem;
+
+            margin-bottom: 16px;
+
+            flex-grow: 1;
+
+        }
+
+
+
+        .product-footer {
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            margin-top: 12px;
+
+            border-top: 1px solid var(--border-color);
+
+            padding-top: 14px;
+
+        }
+
+
+
+        .product-price {
+
+            font-size: 1.3rem;
+
+            font-weight: 800;
+
+            color: #fff;
+
+        }
+
+
+
+        .product-price small {
+
+            font-size: 0.75rem;
+
+            font-weight: 400;
+
+            color: var(--text-muted);
+
+        }
+
+
+
+        .order-btn {
+
+            background: rgba(255, 255, 255, 0.08);
+
+            border: 1px solid var(--border-color);
+
+            color: #fff;
+
+            padding: 7px 16px;
+
+            border-radius: 50px;
+
+            font-weight: 600;
+
+            font-size: 0.8rem;
+
+            text-decoration: none;
+
+            transition: all 0.3s ease;
+
+            cursor: pointer;
+
+        }
+
+
+
+        .product-card:hover .order-btn {
+
+            background: linear-gradient(135deg, var(--primary-accent), var(--secondary-accent));
+
+            border-color: transparent;
+
+            box-shadow: 0 4px 10px var(--glow-color);
+
+        }
+
+
+
+        /* Calculator */
+
+        .calculator-section {
+
+            background: var(--card-bg);
+
+            border: 1px solid var(--border-color);
+
+            border-radius: 24px;
+
+            padding: 35px;
+
+            margin-bottom: 70px;
+
+            backdrop-filter: blur(10px);
+
+        }
+
+
+
+        .calc-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 35px;
+
+            align-items: center;
+
+        }
+
+
+
+        @media (max-width: 768px) {
+
+            .calc-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+
+
+        .calc-info h2 {
+
+            font-size: 1.8rem;
+
+            font-weight: 800;
+
+            margin-bottom: 12px;
+
+        }
+
+
+
+        .calc-info p {
+
+            color: var(--text-muted);
+
+            margin-bottom: 18px;
+
+        }
+
+
+
+        .form-group {
+
+            margin-bottom: 18px;
+
+        }
+
+
+
+        .form-group label {
+
+            display: block;
+
+            font-size: 0.9rem;
+
+            font-weight: 600;
+
+            margin-bottom: 6px;
+
+            color: var(--text-muted);
+
+        }
+
+
+
+        .form-control {
+
+            width: 100%;
+
+            background: rgba(0, 0, 0, 0.3);
+
+            border: 1px solid var(--border-color);
+
+            border-radius: 12px;
+
+            padding: 12px 14px;
+
+            color: white;
+
+            font-size: 1rem;
+
+            outline: none;
+
+            transition: border-color 0.3s ease;
+
+        }
+
+
+
+        .form-control:focus {
+
+            border-color: var(--primary-accent);
+
+        }
+
+
+
+        .calc-result {
+
+            background: rgba(255, 255, 255, 0.03);
+
+            border-radius: 16px;
+
+            padding: 25px;
+
+            text-align: center;
+
+            border: 1px dashed var(--border-color);
+
+        }
+
+
+
+        .calc-result-price {
+
+            font-size: 2.2rem;
+
+            font-weight: 800;
+
+            color: var(--primary-accent);
+
+            margin: 8px 0;
+
+        }
+
+
+
+        /* FAQ */
+
+        .faq {
+
+            margin-bottom: 70px;
+
+        }
+
+
+
+        .faq h2 {
+
+            text-align: center;
+
+            font-size: 2rem;
+
+            font-weight: 800;
+
+            margin-bottom: 35px;
+
+        }
+
+
+
+        .faq-grid {
+
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 14px;
+
+            max-width: 800px;
+
+            margin: 0 auto;
+
+        }
+
+
+
+        .faq-item {
+
+            background: var(--card-bg);
+
+            border: 1px solid var(--border-color);
+
+            border-radius: 16px;
+
+            padding: 18px 22px;
+
+            cursor: pointer;
+
+            transition: all 0.3s ease;
+
+        }
+
+
+
+        .faq-item:hover {
+
+            border-color: rgba(255, 255, 255, 0.15);
+
+        }
+
+
+
+        .faq-question {
+
+            font-weight: 700;
+
+            font-size: 1rem;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+        }
+
+
+
+        .faq-answer {
+
+            color: var(--text-muted);
+
+            font-size: 0.92rem;
+
+            margin-top: 10px;
+
+            display: none;
+
+        }
+
+
+
+        .faq-item.active .faq-answer {
+
+            display: block;
+
+        }
+
+
+
+        /* Footer */
+
+        footer {
+
+            border-top: 1px solid var(--border-color);
+
+            padding: 40px 0 25px;
+
+            background: #03040a;
+
+            color: var(--text-muted);
+
+            font-size: 0.85rem;
+
+        }
+
+
+
+        .footer-grid {
+
+            display: grid;
+
+            grid-template-columns: 2fr 1fr 1fr;
+
+            gap: 35px;
+
+            margin-bottom: 35px;
+
+        }
+
+
+
+        @media (max-width: 768px) {
+
+            .footer-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .hero h1 {
+
+                font-size: 2.2rem;
+
+            }
+
+            .nav-links a:not(.cta-btn) {
+
+                display: none;
+
+            }
+
+        }
+
+
+
+        .footer-brand p {
+
+            margin-top: 12px;
+
+            max-width: 280px;
+
+        }
+
+
+
+        .footer-links h4 {
+
+            color: white;
+
+            font-weight: 700;
+
+            margin-bottom: 16px;
+
+        }
+
+
+
+        .footer-links ul {
+
+            list-style: none;
+
+        }
+
+
+
+        .footer-links ul li {
+
+            margin-bottom: 8px;
+
+        }
+
+
+
+        .footer-links ul li a {
+
+            color: var(--text-muted);
+
+            text-decoration: none;
+
+            transition: color 0.3s ease;
+
+        }
+
+
+
+        .footer-links ul li a:hover {
+
+            color: var(--primary-accent);
+
+        }
+
+
+
+        .footer-bottom {
+
+            text-align: center;
+
+            padding-top: 25px;
+
+            border-top: 1px solid var(--border-color);
+
+        }
+
+
+
+        /* responsive tweaks */
+
+        @media (max-width: 480px) {
+
+            .product-card {
+
+                padding: 18px;
+
+            }
+
+            .product-price {
+
+                font-size: 1.1rem;
+
+            }
+
+            .calc-result-price {
+
+                font-size: 1.8rem;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+    <!-- Navigation -->
+
+    <header>
+
+        <div class="container nav-wrapper">
+
+            <a href="#" class="logo">STARLINK SHOP</a>
+
+            <div class="nav-links">
+
+                <a href="#store">ပစ္စည်းများ</a>
+
+                <a href="#calculator">MLBB စိန်များ</a>
+
+                <a href="#faq">မေးခွန်းများ</a>
+
+                <a href="https://t.me/starlinkidverify" target="_blank">ချန်နယ်</a>
+
+                <a href="https://t.me/starlinkidsolution_bot" class="cta-btn" target="_blank">Telegram မှာမှာယူရန်</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Hero -->
+
+    <section class="container hero">
+
+        <h1>သင်၏ <span>ဒစ်ဂျစ်တယ်ပရီမီယံ</span> စတိုးဆိုင်</h1>
+
+        <p>Starlink ဒေသဆိုင်ရာ ပြင်ဆင်မှုများ၊ လုံခြုံသော ကမ္ဘာ့ငွေပေးချေကတ်များ၊ အဆင့်မြင့် AI အကောင့်များနှင့် ဂိမ်း top-up များကို ၂၄/၇ အလိုအလျောက် ပေးပို့သည်။</p>
+
+        <div class="hero-buttons">
+
+            <a href="#store" class="cta-btn">ဈေးဝယ်ရန်</a>
+
+            <a href="https://t.me/starlinkidsolution_bot" target="_blank" class="btn-outline">Telegram Bot ဖွင့်ရန်</a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Features -->
+
+    <div class="container features">
+
+        <div class="feature-card">
+
+            <div class="feature-icon">⚡</div>
+
+            <h3>ချက်ချင်းပေးပို့</h3>
+
+            <p>ငွေပေးချေမှု စစ်ဆေးပြီးသည်နှင့် ဂိမ်း top-up နှင့် စာရင်းသွင်းမှုများကို ချက်ချင်းဆောင်ရွက်ပေးသည်။</p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">📡</div>
+
+            <h3>Starlink ကျွမ်းကျင်သူများ</h3>
+
+            <p>ကမ္ဘာတစ်ဝှမ်း အမြန်နှုန်းမြင့် ပြင်ဆင်မှုများနှင့် အတည်ပြုထားသော ဒေသဆိုင်ရာ ငွေပေးချေမှုများကို ပေးအပ်သည်။</p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🔒</div>
+
+            <h3>လုံခြုံသော အတည်ပြုချက်</h3>
+
+            <p>လုံခြုံပြီး ယုံကြည်စိတ်ချရသော ငွေပေးချေနည်းလမ်းများ။ ဖောက်သည်နှင့် အက်ဒမင် အကြောင်းကြားချက် မြန်ဆန်သည်။</p>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- Products -->
+
+    <section class="container" id="store" style="padding: 30px 0;">
+
+        <div class="tabs-container">
+
+            <button class="tab-btn active" onclick="filterCategory('all')">အားလုံး</button>
+
+            <button class="tab-btn" onclick="filterCategory('starlink')">Starlink & ကတ်များ</button>
+
+            <button class="tab-btn" onclick="filterCategory('ai')">AI & ဖန်တီးမှု</button>
+
+            <button class="tab-btn" onclick="filterCategory('games')">ဂိမ်းများ & ချတ်</button>
+
+        </div>
+
+
+
+        <div class="products-grid" id="productsGrid">
+
+            <!-- Redot Card -->
+            <div class="product-card" data-category="starlink">
+                <div class="product-image">
+                    <img src="visa_redot.png" alt="Redot Visa Card" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🔴</span>
+                        <span class="product-badge">ကတ်</span>
+                    </div>
+                    <h3>Redot Visa ကတ်</h3>
+                    <p class="product-desc">မြန်ဆန်၊ လုံခြုံပြီး ကမ္ဘာတစ်ဝှမ်းသုံးနိုင်သော Visa ကတ်။ Starlink ငွေပေးချေမှုနှင့် အွန်လိုင်းဝယ်ယူမှုများအတွက် အထူးသင့်တော်သည်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">400,000 Ks</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Redot%20Visa%20Card" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Bybit Card -->
+            <div class="product-card" data-category="starlink">
+                <div class="product-image">
+                    <img src="visa_bybit.png" alt="Bybit Visa Card" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🟡</span>
+                        <span class="product-badge">ကတ်</span>
+                    </div>
+                    <h3>Bybit Visa ကတ်</h3>
+                    <p class="product-desc">ပရီမီယံအဆင့် ယုံကြည်စိတ်ချရသော virtual ကတ်ဖြစ်သည်။ Starlink လစဉ်ငွေပေးချေမှုများအတွက် အကောင်းဆုံးဖြေရှင်းချက်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">450,000 Ks</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Bybit%20Visa%20Card" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Starlink Japan -->
+            <div class="product-card" data-category="starlink">
+                <div class="product-image">
+                    <img src="starlink_japan.png" alt="Starlink Japan" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🇯🇵</span>
+                        <span class="product-badge">Starlink</span>
+                    </div>
+                    <h3>Starlink ဂျပန်</h3>
+                    <p class="product-desc">ဂျပန်ဒေသဆိုင်ရာ ဂြိုလ်တုပြင်ဆင်မှု။ အလွန်ကောင်းမွန်သော အမြန်နှုန်းနှင့် ချိတ်ဆက်မှု ယုံကြည်စိတ်ချရမှု။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">493,500 MMK</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Starlink%20Japan%20Package" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Starlink Philippines -->
+            <div class="product-card" data-category="starlink">
+                <div class="product-image">
+                    <img src="starlink_php.png" alt="Starlink Philippines" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🇵🇭</span>
+                        <span class="product-badge">Starlink</span>
+                    </div>
+                    <h3>Starlink ဖိလစ်ပိုင်</h3>
+                    <p class="product-desc">အရှေ့တောင်အာရှဒေသ ပြင်ဆင်မှု။ အိမ်၊ ရုံး သို့မဟုတ် ဝေးလံသောနေရာများအတွက် နှောင့်နှေးမှုနည်းသော အင်တာနက်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">488,200 MMK</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Starlink%20Philippines%20Package" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Starlink EU -->
+            <div class="product-card" data-category="starlink">
+                <div class="product-image">
+                    <img src="starlink_eu.png" alt="Starlink EU" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🇪🇺</span>
+                        <span class="product-badge">Starlink</span>
+                    </div>
+                    <h3>Starlink ဥရောပ</h3>
+                    <p class="product-desc">ဥရောပသမဂ္ဂ ပြင်ဆင်မှု။ လုံခြုံသော ချိတ်ဆက်မှုနှင့် အမြန်နှုန်းမြင့် စွမ်းဆောင်ရည်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">514,500 MMK</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Starlink%20EU%20Package" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Starlink Argentina -->
+            <div class="product-card" data-category="starlink">
+                <div class="product-image">
+                    <img src="starlink_ars.png" alt="Starlink Argentina" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🇦🇷</span>
+                        <span class="product-badge">Starlink</span>
+                    </div>
+                    <h3>Starlink အာဂျင်တီးနား</h3>
+                    <p class="product-desc">အာဂျင်တီးနားဒေသ ဂြိုလ်တုပြင်ဆင်မှု။ ကမ္ဘာ့အသုံးပြုသူများအတွက် ထူးခြားသော တန်ဖိုးရှိစျေးနှုန်း။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">500,000 MMK</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Starlink%20Argentina%20Package" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- ChatGPT Pro -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="chatgpt_pro.png" alt="ChatGPT Pro" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🧠</span>
+                        <span class="product-badge">AI အကောင့်</span>
+                    </div>
+                    <h3>ChatGPT Plus Pro</h3>
+                    <p class="product-desc">GPT-4o၊ အဆင့်မြင့် ခွဲခြမ်းစိတ်ဖြာမှု၊ custom GPTs နှင့် ပိုမိုမြန်ဆန်သော တုံ့ပြန်မှုများကို ရယူသုံးစွဲနိုင်သည်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">50,000 Ks <small>/လ</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20ChatGPT%20Pro%20Account" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- ChatGPT Go -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="chatgpt_go.png" alt="ChatGPT Go" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">⚡</span>
+                        <span class="product-badge">AI အကောင့်</span>
+                    </div>
+                    <h3>ChatGPT Go</h3>
+                    <p class="product-desc">နေ့စဉ်အသုံးပြုရန် တတ်နိုင်သော AI အကူအညီ။ အခြေခံမေးခွန်းများ၊ လုပ်ငန်းဆောင်တာများနှင့် သုတေသနအတွက် သင့်တော်သည်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">40,000 Ks <small>/လ</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20ChatGPT%20Go%20Account" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Gemini Pro -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="gemini_pro.png" alt="Gemini Pro" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🌟</span>
+                        <span class="product-badge">AI အကောင့်</span>
+                    </div>
+                    <h3>Gemini Pro နှစ်စဉ်</h3>
+                    <p class="product-desc">Google ၏ အဆင့်မြင့် ခွဲခြမ်းစိတ်ဖြာမှုပုံစံ။ ဒေတာပေါင်းစည်းမှု၊ ကုဒ်ရေးသားမှုနှင့် သုတေသနလုပ်ငန်းများအတွက်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">200,000 Ks <small>/နှစ်</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Gemini%20Pro%20Yearly" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Google Pro -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="google_pro.png" alt="Google One Pro" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">☁️</span>
+                        <span class="product-badge">Google</span>
+                    </div>
+                    <h3>Google One Pro (2TB)</h3>
+                    <p class="product-desc">Google Photos premium features, Drive extra storage (2TB) နှင့် Gemini Advanced သုံးစွဲခွင့်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">35,000 Ks <small>/လ</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Google%20One%20Pro%20(2TB)%20Account" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- CapCut Pro -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="capcut_pro.png" alt="CapCut Pro" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">✂️</span>
+                        <span class="product-badge">ဖန်တီးမှု</span>
+                    </div>
+                    <h3>CapCut Pro</h3>
+                    <p class="product-desc">ပရီမီယံအင်္ဂါရပ်များ၊ filter များ၊ ရေစာမပါဘဲ PC နှင့် မိုဘိုင်းပေါ်တွင် အမြန် cloud rendering။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">40,000 Ks <small>/လ</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20CapCut%20Pro" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Canva Pro -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="canva_pro.png" alt="Canva Pro" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🎨</span>
+                        <span class="product-badge">ဖန်တီးမှု</span>
+                    </div>
+                    <h3>Canva Pro</h3>
+                    <p class="product-desc">ပရီမီယံ ပုံသဏ္ဍာန်စာကြည့်တိုက်၊ အလိုအလျောက် နောက်ခံဖယ်ရှားမှု၊ brand kit နှင့် အကန့်အသတ်မဲ့ ဒီဇိုင်းပုံစံများ။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">50,000 Ks <small>/လ</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Canva%20Pro" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Adobe CC -->
+            <div class="product-card" data-category="ai">
+                <div class="product-image">
+                    <img src="adobe_cc.png" alt="Adobe CC" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🖌️</span>
+                        <span class="product-badge">ဖန်တီးမှု</span>
+                    </div>
+                    <h3>Adobe Creative Cloud</h3>
+                    <p class="product-desc">Photoshop၊ Illustrator၊ Premiere နှင့် အခြားသော ဒီဇိုင်းဆော့ဝဲများအတွက် တိုက်ရိုက် activation key များ။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">50,000 Ks <small>/လ</small></span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Adobe%20CC" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- MLBB Weekly Diamond Pass -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="mlbb_weekly.png" alt="MLBB Weekly Diamond Pass" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🎟️</span>
+                        <span class="product-badge">MLBB Pass</span>
+                    </div>
+                    <h3>Weekly Diamond Pass</h3>
+                    <p class="product-desc">နေ့စဉ်စိန်နှင့် ဆုလာဘ်များ စုစုပေါင်း ၂၁၀ 💎 ရရှိမည့် အပတ်စဉ် စိန် Pass။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">7,750 MMK</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20MLBB%20Weekly%20Diamond%20Pass" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- MLBB Twilight Pass -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="mlbb_twilight.png" alt="MLBB Twilight Pass" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🎁</span>
+                        <span class="product-badge">MLBB Pass</span>
+                    </div>
+                    <h3>Twilight Pass</h3>
+                    <p class="product-desc">level အလိုက် exclusive skin များနှင့် စိန်များကို ရယူနိုင်မည့် Twilight Pass အကောင့်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">42,250 MMK</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20MLBB%20Twilight%20Pass" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- MLBB Diamonds -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="mlbb_diamonds.png" alt="MLBB Diamonds" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">💎</span>
+                        <span class="product-badge">MLBB စိန်</span>
+                    </div>
+                    <h3>MLBB စိန်များ (Top-up)</h3>
+                    <p class="product-desc">86 💎 မှ 9288 💎 အထိ အမြန်ဆုံးနှင့် အလုံခြုံဆုံး top-up စိန်များ။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">6,450 Ks မှစတင်၍</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20top%20up%20MLBB%20Diamonds" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Telegram Account -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="telegram_acc.png" alt="Telegram Account" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">📱</span>
+                        <span class="product-badge">ချတ်အကောင့်</span>
+                    </div>
+                    <h3>တယ်လီဂရမ်အကောင့်</h3>
+                    <p class="product-desc">စျေးကွက်ရှာဖွေခြင်း သို့မဟုတ် ပံ့ပိုးကူညီမှုလုပ်ငန်းများအတွက် ကြိုတင်အသက်သွင်းထားသော လုံခြုံသည့် တယ်လီဂရမ်အကောင့်များ။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">20,000 Ks</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Telegram%20Account" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Viber Account -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="viber_acc.png" alt="Viber Account" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">💬</span>
+                        <span class="product-badge">ချတ်အကောင့်</span>
+                    </div>
+                    <h3>Viber အကောင့်</h3>
+                    <p class="product-desc">ပြည်တွင်းဆက်သွယ်ရေးလုပ်ငန်းများအတွက် အတည်ပြုထားသော virtual ဖုန်းနံပါတ်များနှင့် ပြင်ဆင်မှုများ။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">20,000 Ks</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Viber%20Account" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- Google Play Gift Code -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="https://placehold.co/600x400/1a5a2a/2ecc71?text=Google+Play" alt="Google Play" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">🎮</span>
+                        <span class="product-badge">လက်ဆောင်ကတ်</span>
+                    </div>
+                    <h3>Google Play လက်ဆောင်ကတ်</h3>
+                    <p class="product-desc">အတည်ပြုထားသော Google Play ငွေလက်ကျန် ဖြည့်သွင်းမှု။ ဂိမ်းများနှင့် အက်ပ်များကို တိုက်ရိုက်ဝယ်ယူရန် အလုံခြုံဆုံးနည်းလမ်း။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">7,000 Ks</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20order%20Google%20Play%20Card" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+            <!-- USDT -->
+            <div class="product-card" data-category="games">
+                <div class="product-image">
+                    <img src="usdt.png" alt="USDT" />
+                </div>
+                <div>
+                    <div class="product-header">
+                        <span class="product-emoji">💵</span>
+                        <span class="product-badge">Crypto</span>
+                    </div>
+                    <h3>USDT လဲလှယ်မှု</h3>
+                    <p class="product-desc">မြန်ဆန်သော cryptocurrency လဲလှယ်မှု။ MMK မှ USDT သို့ သို့မဟုတ် အပြန်အလှန် ပြောင်းလဲနိုင်သည်။ ယုံကြည်စိတ်ချရပြီး လုံခြုံသည်။</p>
+                </div>
+                <div class="product-footer">
+                    <span class="product-price">4,500 Ks / $</span>
+                    <a href="https://t.me/starlinkidsolution_bot?text=Hi!%20I'd%20like%20to%20buy%20USDT" target="_blank" class="order-btn">မှာယူရန်</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MLBB Calculator -->
+
+    <section class="container calculator-section" id="calculator">
+
+        <div class="calc-grid">
+
+            <div class="calc-info">
+
+                <h2>Mobile Legends (MLBB) <br /><span>ပက်ကေ့ချ် တွက်ချက်မှု</span></h2>
+
+                <p>သင်၏ နှစ်သက်ရာ pass၊ ပထမဆုံး ငွေဖြည့်မှု သို့မဟုတ် ပုံမှန်စိန်များကို ရွေးချယ်ပါ။ စျေးနှုန်းကို ကြည့်ရှုပြီး Telegram Bot သို့ အလိုအလျောက် မှာယူမှုပြုလုပ်ပါ။</p>
+
+                <div class="form-group">
+
+                    <label for="gamePackage">MLBB ပက်ကေ့ချ် ရွေးချယ်ပါ</label>
+
+                    <select id="gamePackage" class="form-control" onchange="calculatePrice()">
+
+                        <optgroup label="🎟️ Pass များ">
+
+                            <option value="7750" data-code="weekly" data-name="အပတ်စဉ် စိန် Pass">အပတ်စဉ် စိန် Pass — 7,750 MMK</option>
+
+                            <option value="42250" data-code="twilight" data-name="Twilight Pass">Twilight Pass — 42,250 MMK</option>
+
+                        </optgroup>
+
+                        <optgroup label="🎁 ပထမဆုံး ငွေဖြည့်မှု (2x အပို)">
+
+                            <option value="4100" data-code="fr_50" data-name="50+50 စိန် ပထမဆုံးငွေဖြည့်">50+50 💎 ပထမဆုံးငွေဖြည့် — 4,100 MMK</option>
+
+                            <option value="12500" data-code="fr_150" data-name="150+150 စိန် ပထမဆုံးငွေဖြည့်">150+150 💎 ပထမဆုံးငွေဖြည့် — 12,500 MMK</option>
+
+                            <option value="20000" data-code="fr_250" data-name="250+250 စိန် ပထမဆုံးငွေဖြည့်">250+250 💎 ပထမဆုံးငွေဖြည့် — 20,000 MMK</option>
+
+                            <option value="40400" data-code="fr_500" data-name="500+500 စိန် ပထမဆုံးငွေဖြည့်">500+500 💎 ပထမဆုံးငွေဖြည့် — 40,400 MMK</option>
+
+                        </optgroup>
+
+                        <optgroup label="💎 ပုံမှန်စိန်များ">
+
+                            <option value="6450" data-code="nd_86" data-name="86 စိန်">86 💎 — 6,450 MMK</option>
+
+                            <option value="12750" data-code="nd_172" data-name="172 စိန်">172 💎 — 12,750 MMK</option>
+
+                            <option value="18850" data-code="nd_257" data-name="257 စိန်">257 💎 — 18,850 MMK</option>
+
+                            <option value="25550" data-code="nd_343" data-name="343 စိန်">343 💎 — 25,550 MMK</option>
+
+                            <option value="31950" data-code="nd_429" data-name="429 စိန်">429 💎 — 31,950 MMK</option>
+
+                            <option value="38550" data-code="nd_515" data-name="515 စိန်">515 💎 — 38,550 MMK</option>
+
+                            <option value="44050" data-code="nd_600" data-name="600 စိန်">600 💎 — 44,050 MMK</option>
+
+                            <option value="51000" data-code="nd_706" data-name="706 စိန်">706 💎 — 51,000 MMK</option>
+
+                            <option value="64600" data-code="nd_878" data-name="878 စိန်">878 💎 — 64,600 MMK</option>
+
+                            <option value="70450" data-code="nd_963" data-name="963 စိန်">963 💎 — 70,450 MMK</option>
+
+                            <option value="76450" data-code="nd_1049" data-name="1049 စိန်">1049 💎 — 76,450 MMK</option>
+
+                            <option value="83400" data-code="nd_1135" data-name="1135 စိန်">1135 💎 — 83,400 MMK</option>
+
+                            <option value="103450" data-code="nd_1412" data-name="1412 စိန်">1412 💎 — 103,450 MMK</option>
+
+                            <option value="157800" data-code="nd_2195" data-name="2195 စိန်">2195 💎 — 157,800 MMK</option>
+
+                            <option value="208350" data-code="nd_2901" data-name="2901 စိန်">2901 💎 — 208,350 MMK</option>
+
+                            <option value="259100" data-code="nd_3688" data-name="3688 စိန်">3688 💎 — 259,100 MMK</option>
+
+                            <option value="311400" data-code="nd_4394" data-name="4394 စိန်">4394 💎 — 311,400 MMK</option>
+
+                            <option value="389800" data-code="nd_5532" data-name="5532 စိန်">5532 💎 — 389,800 MMK</option>
+
+                            <option value="647400" data-code="nd_9288" data-name="9288 စိန်">9288 💎 — 647,400 MMK</option>
+
+                        </optgroup>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="calc-result">
+
+                <h3>ပက်ကေ့ချ်စျေးနှုန်း</h3>
+
+                <div class="calc-result-price" id="calcPriceDisplay">7,750 MMK</div>
+
+                <p style="margin-bottom: 18px;" id="calcNameDisplay">အပတ်စဉ် စိန် Pass</p>
+
+                <a href="#" id="calcOrderBtn" target="_blank" class="cta-btn" style="display:inline-block;">Telegram မှ မှာယူရန်</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FAQ -->
+
+    <section class="container faq" id="faq">
+
+        <h2>အမေးများသော မေးခွန်းများ</h2>
+
+        <div class="faq-grid">
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+
+                <div class="faq-question">မှာယူခြင်းက ဘယ်လိုအလုပ်လုပ်သလဲ? <span>+</span></div>
+
+                <div class="faq-answer">"မှာယူရန်" ခလုတ်ကိုနှိပ်ပါက ကျွန်ုပ်တို့၏ အလိုအလျောက် Telegram Bot သို့ ကြိုတင်ရေးသားထားသော စာသားဖြင့် ပြန်ညွှန်းပေးသည်။ စာသားကိုပေးပို့ပါ၊ သင့်ဂိမ်း ID / ဝန်ဆောင်မှုလိုအပ်ချက်များကို ထည့်သွင်းပါ၊ ငွေပေးချေပြီးပါက စနစ်က အလိုအလျောက် ဆောင်ရွက်ပေးသည်။</div>
+
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+
+                <div class="faq-question">ဘယ်လိုငွေပေးချေနည်းလမ်းတွေ ရနိုင်သလဲ? <span>+</span></div>
+
+                <div class="faq-answer">ကျွန်ုပ်တို့သည် KBZPay၊ WaveMoney နှင့် USDT ကို ပံ့ပိုးပေးသည်။ ငွေပေးချေမှုညွှန်ကြားချက်များကို Telegram ဘော့စကားဝိုင်းအတွင်း အလိုအလျောက် ထုတ်ပေးပါသည်။</div>
+
+            </div>
+
+            <div class="faq-item" onclick="toggleFaq(this)">
+
+                <div class="faq-question">top-up/အသက်သွင်းခြင်းက ဘယ်လောက်မြန်သလဲ? <span>+</span></div>
+
+                <div class="faq-answer">MLBB စိန် Pass များကို ၁ မိနစ်မှ ၅ မိနစ်အတွင်း ပေးပို့သည်။ Starlink ပြင်ဆင်မှုများနှင့် virtual Visa ကတ်အသေးစိတ်များကို အတည်ပြုပြီးနောက် ၁၀-၃၀ မိနစ်အတွင်း ပေးအပ်လေ့ရှိသည်။</div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#" class="logo">STARLINK SHOP</a>
+
+                <p>ဂိမ်း pass များ၊ ဒေသဆိုင်ရာ Starlink ဟာ့ဒ်ဝဲဖြေရှင်းချက်များ၊ virtual ဘဏ်ကတ်အသက်သွင်းမှုများနှင့် AI လိုင်စင်များအတွက် သင်၏ အဆင့်မြင့်တံခါးပေါက်။</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h4>ပစ္စည်းများ</h4>
+
+                <ul>
+
+                    <li><a href="#store">Starlink ဟာ့ဒ်ဝဲ</a></li>
+
+                    <li><a href="#store">Virtual Visa ကတ်များ</a></li>
+
+                    <li><a href="#store">ပရီမီယံ AI ကိရိယာများ</a></li>
+
+                    <li><a href="#calculator">MLBB စိန်များ</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h4>ဆက်သွယ်ရန် & ချန်နယ်များ</h4>
+
+                <ul>
+
+                    <li><a href="https://t.me/starlinkidsolution_bot" target="_blank">Telegram အက်ဒမင် Bot</a></li>
+
+                    <li><a href="https://t.me/starlinkidverify" target="_blank">အပ်ဒိတ်ချန်နယ်</a></li>
+
+                    <li><a href="https://t.me/starlinkidsolution_bot" target="_blank">ပိုင်ရှင် ပံ့ပိုးကူညီမှု</a></li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>&copy; 2026 StarLink Shop. All Rights Reserved. အမြန်ပေးပို့မှုအာမခံချက်ဖြင့် တည်ဆောက်ထားသည်။</p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        // Category Filter
+
+        function filterCategory(category) {
+
+            const buttons = document.querySelectorAll('.tab-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            event.target.classList.add('active');
+
+
+
+            const cards = document.querySelectorAll('.product-card');
+
+            cards.forEach(card => {
+
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+
+                    card.style.display = 'flex';
+
+                } else {
+
+                    card.style.display = 'none';
+
+                }
+
+            });
+
+        }
+
+
+
+        // FAQ Toggle
+
+        function toggleFaq(element) {
+
+            element.classList.toggle('active');
+
+            const icon = element.querySelector('.faq-question span');
+
+            icon.textContent = element.classList.contains('active') ? '−' : '+';
+
+        }
+
+
+
+        // MLBB Calculator
+
+        function calculatePrice() {
+
+            const selector = document.getElementById('gamePackage');
+
+            const selectedOption = selector.options[selector.selectedIndex];
+
+            const price = parseInt(selectedOption.value).toLocaleString();
+
+            const name = selectedOption.getAttribute('data-name');
+
+
+
+            document.getElementById('calcPriceDisplay').textContent = price + ' MMK';
+
+            document.getElementById('calcNameDisplay').textContent = name;
+
+
+
+            const baseUrl = 'https://t.me/starlinkidsolution_bot';
+
+            const textParam = encodeURIComponent(`Hi, I want to purchase MLBB package: ${name} (${price} MMK). Send me payment instructions.`);
+
+            document.getElementById('calcOrderBtn').href = `${baseUrl}?text=${textParam}`;
+
+        }
+
+
+
+        window.onload = calculatePrice;
+
+    </script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
